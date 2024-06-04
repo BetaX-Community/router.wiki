@@ -16,12 +16,12 @@ to download data for the bus lines of the urban area of Antananarivo, the capita
 
 - `list-bus-stop`
 
-Currently, it's listing the bus lines with their associated data.
+It's listing the bus lines with their associated data and create a text file with
+the list of bus stops for each bus line.
 
 - `parse-xml`
 
-Parse the XML file provided as an argument and write HTML that shows the line in a map and a text file with
-the list of bus stops that belong to that bus line.
+Parse the XML file provided as an argument and write a HTML showing the line in a map.
 
 - `test-json`
 
